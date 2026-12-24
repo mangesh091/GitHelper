@@ -1,0 +1,25 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "editor.quickSuggestionsDelay": 0,
+    "editor.formatOnSave": false,
+    "java.compile.nullAnalysis.mode": "automatic",
+    "editor.quickSuggestions": {
+        "other": true,
+        "comments": true,
+        "strings": true
+    },
+    // "editor.suggestOnTriggerCharacters": true,
+    // "editor.tabCompletion": "on",
+    // "editor.parameterHints.enabled": true,
+    // "java.completion.enabled": true,
+    // "java.signatureHelp.enabled": true,
+    // "editor.acceptSuggestionOnEnter": "on",
+    "terminal.integrated.suggest.quickSuggestions": {
+        "commands": "on",
+        "arguments": "on",
+        "unknown": "on"
+    },
+    "emmet.useInlineCompletions": true,
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "editor.inlineCompletionsAccessibilityVerbose": true
+}
